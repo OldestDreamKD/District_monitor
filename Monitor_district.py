@@ -21,12 +21,10 @@ TARGET_DATES = [
 ]
 
 # Ignore all cinemas whose names contain these terms
-EXCLUDED_CINEMAS = [
-    "PVR",
-]
+EXCLUDED_CINEMAS = []
 
 # Minimum available seats required before alerting
-MIN_AVAILABLE_SEATS = 20
+MIN_AVAILABLE_SEATS = 5
 
 ALERTED_FILE = "district_alerted.json"
 
