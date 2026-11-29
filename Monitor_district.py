@@ -15,10 +15,9 @@ LANGUAGE_KEYS = {
 }
 
 TARGET_DATES = [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
+    "2026-12-18",  # Friday
+    "2026-12-19",  # Saturday
+    "2026-12-20",  # Sunday
 ]
 
 # Ignore all cinemas whose names contain these terms
@@ -376,6 +375,10 @@ def check_all():
 
                     fmt = session.get("scrnFmt", "")
                     audi = session.get("audi", "")
+
+                    # Exclude all 3D screenings
+                    if "3d" in f"{fmt} {audi}".lower():
+                    continue
 
                     # Track each individual show, not the whole cinema
                     key = (
