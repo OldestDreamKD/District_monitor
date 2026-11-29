@@ -376,7 +376,7 @@ def check_all():
 
                     # Exclude all 3D screenings
                     if "3d" in f"{fmt} {audi}".lower():
-                    continue
+                        continue
 
                     # Track each individual show, not the whole cinema
                     key = (
