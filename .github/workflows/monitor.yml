@@ -1,8 +1,7 @@
+
 name: District Monitor
 
 on:
-  schedule:
-    - cron: '*/5 * * * *'
   workflow_dispatch:
 
 jobs:
@@ -37,7 +36,7 @@ jobs:
 
       - name: Commit alerted.json if changed
         run: |
-          git config user.name  "github-actions[bot]"
+          git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add district_alerted.json
           git diff --staged --quiet || git commit -m "Update alerted.json [skip ci]"
